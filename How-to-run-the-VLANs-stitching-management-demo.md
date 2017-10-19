@@ -27,6 +27,8 @@
   - [how to execute this playbook if you want to add vlans](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#execute-this-playbook-if-you-want-to-add-vlans)
 
 ### Get the devices inventory 
+
+The junos_facts of the network devices will be saved in the directory [inventory](https://github.com/ksator/EVPN_DCI_automation/tree/master/inventory) 
 ```
 # ansible-playbook pb.get.junos.facts.yml
 
@@ -153,6 +155,8 @@ Theia                      : ok=3    changed=0    unreachable=0    failed=0
 [refer to this link](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-generate-yaml-variables-for-ansible-from-a-csv-file)
 
 ### render the templates locally if you want to see the configuration files that are going to be generated: 
+
+The [templates](https://github.com/ksator/EVPN_DCI_automation/tree/master/templates) with the [groups variables](https://github.com/ksator/EVPN_DCI_automation/tree/master/group_vars) and [host variables](https://github.com/ksator/EVPN_DCI_automation/tree/master/host_vars) will be rendered in the directory [render](https://github.com/ksator/EVPN_DCI_automation/tree/master/render) 
 
 #### Generate the configuration that describes the desired state (best approach, declarative approach)
 ```
@@ -1466,7 +1470,11 @@ PLAY RECAP *********************************************************************
 Superfast                  : ok=1    changed=1    unreachable=0    failed=0
 ```
 
+
 #### execute this playbook to enforce the desired state against the network: 
+
+The junos configuration file of the network devices will be saved in the directory [backup] (https://github.com/ksator/EVPN_DCI_automation/tree/master/backup)
+
 ```
 # ansible-playbook pb.replacevlans.yml
 
@@ -1663,7 +1671,6 @@ Superfast                  : ok=2    changed=0    unreachable=0    failed=0
 Theia                      : ok=2    changed=0    unreachable=0    failed=0
 
 ```
-
 #### login on junos devices and run some show commands: 
 ```
 jnpr@Theia-QFX> show system commit
@@ -2676,6 +2683,9 @@ unit 208 {
 ```
 
 ### rollback the setup to the previous state: 
+
+The diffs will be written in the directory [rollback](https://github.com/ksator/EVPN_DCI_automation/tree/master/rollback)
+
 ```
 # ansible-playbook pb.rollback.yml --extra-vars rbid=1
 
