@@ -6,7 +6,7 @@
   - [Get the junos facts from the devices](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#get-the-devices-inventory) 
   - [verify bgp sessions state is Established](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#verify-bgp-sessions-state-is-established) 
 
-- [How to generate yaml variables for ansible from a csv file](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-yaml-variables-for-ansible-from-a-csv-file)
+- [How to generate yaml variables for ansible and jinja from a csv file](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-yaml-variables-for-ansible-from-a-csv-file)
 
 - [how to render the templates locally if you want to see the configuration files that are going to be generated](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#render-the-templates-locally-if-you-want-to-see-the-configuration-files-that-are-going-to-be-generated) 
   - [Generate the configuration that describes the desired state (best approach, declarative approach)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-the-configuration-that-describes-the-desired-state-best-approach-declarative-approach)
