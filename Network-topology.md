@@ -11,4 +11,4 @@ QFX21, QFX22, QFX23, QFX24, QFX6 and QFX11 do L2 only.
 QFX21 and 22 use MC-LAG. QFX23 and 24 use MC-LAG.    
 QFX6 uses a LAG. QFX11 uses a LAG. 
 
-![resources/topology.png](resources/topology.png)
+![resources/topology.png](https://github.com/ksator/EVPN_DCI_automation/blob/master/resources/topology.png)
