@@ -1,5 +1,5 @@
 It could happen if the device configuration was locked, or if for some reasons the device was not reachable.  
-You can retry manually or you can have your playbooks to retry automatically.
+You can retry [manually](https://github.com/ksator/EVPN_DCI_automation/wiki/how-to-retry-a-playbook-for-the-devices-that-failed#how-to-retry-manually) or you can have your playbooks to retry [automatically](https://github.com/ksator/EVPN_DCI_automation/wiki/how-to-retry-a-playbook-for-the-devices-that-failed#how-to-retry-automatically).
 
 ### how to retry manually
 
