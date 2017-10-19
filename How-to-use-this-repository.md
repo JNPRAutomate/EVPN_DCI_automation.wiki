@@ -11,7 +11,7 @@
   - [Generate the configuration to delete vlans (not the ideal approach to manage the network)]()  
   - [Generate the configuration to add vlans (not the ideal approach to manage the network)]() 
 
-- How to enforce the desired state with a declarative approach 
+- How to enforce the desired VLANs stitching state with a declarative approach 
   - [enforce the desired state against the network (best approach to manage the network. Declarative approach)]() 
   - [execute this playbook in dry-run mode to know what changes would happens on one specific device]()
   - [execute this playbook to enforce the desired state against the network]() 
@@ -20,7 +20,7 @@
 
 - [How to rollback the setup to a previous state]()
 
-- [additionnal playbooks (not ideal as more imperative approach)]()
+- [additional playbooks to manage VLANs stitching (not ideal as more imperative approach)]()
   - [how to execute this playbook if you want to remove vlans]() 
   - [how to execute this playbook if you want to add vlans]()
 
