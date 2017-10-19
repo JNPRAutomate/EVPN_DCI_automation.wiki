@@ -1473,7 +1473,7 @@ Superfast                  : ok=1    changed=1    unreachable=0    failed=0
 
 #### execute this playbook to enforce the desired state against the network: 
 
-The junos configuration file of the network devices will be saved in the directory [backup] (https://github.com/ksator/EVPN_DCI_automation/tree/master/backup)
+The junos configuration file of the network devices will be saved in the directory [backup](https://github.com/ksator/EVPN_DCI_automation/tree/master/backup)
 
 ```
 # ansible-playbook pb.replacevlans.yml
