@@ -1,4 +1,3 @@
-### What to find in this repo: 
 Network automation content with Ansible, Jinja, YAML, Python and Travis CI.  
 - For a DCI demo using EVPN-VXLAN.  
 - With network devices running Junos. Accross 2 differents DC.  
