@@ -3,28 +3,28 @@
 - [How to download the repository locally](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally)
 
 - How to audit the network  
-  - [Get the devices inventory](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#get-the-devices-inventory) 
-  - [verify bgp sessions state is Established](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#verify-bgp-sessions-state-is-established) 
+  - [Get the devices inventory](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#get-the-devices-inventory) 
+  - [verify bgp sessions state is Established](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#verify-bgp-sessions-state-is-established) 
 
-- [How to generate yaml variables for ansible from a csv file](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#generate-yaml-variables-for-ansible-from-a-csv-file)
+- [How to generate yaml variables for ansible from a csv file](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-yaml-variables-for-ansible-from-a-csv-file)
 
-- [how to render the templates locally if you want to see the configuration files that are going to be generated](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#render-the-templates-locally-if-you-want-to-see-the-configuration-files-that-are-going-to-be-generated) 
-  - [Generate the configuration that describes the desired state (best approach, declarative approach)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#generate-the-configuration-that-describes-the-desired-state-best-approach-declarative-approach)
-  - [Generate the configuration to delete vlans (not the ideal approach to manage the network)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#generate-the-configuration-to-delete-vlans-not-the-ideal-approach-to-manage-the-network)  
-  - [Generate the configuration to add vlans (not the ideal approach to manage the network)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#generate-the-configuration-to-add-vlans-not-the-ideal-approach-to-manage-the-network) 
+- [how to render the templates locally if you want to see the configuration files that are going to be generated](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#render-the-templates-locally-if-you-want-to-see-the-configuration-files-that-are-going-to-be-generated) 
+  - [Generate the configuration that describes the desired state (best approach, declarative approach)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-the-configuration-that-describes-the-desired-state-best-approach-declarative-approach)
+  - [Generate the configuration to delete vlans (not the ideal approach to manage the network)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-the-configuration-to-delete-vlans-not-the-ideal-approach-to-manage-the-network)  
+  - [Generate the configuration to add vlans (not the ideal approach to manage the network)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-the-configuration-to-add-vlans-not-the-ideal-approach-to-manage-the-network) 
 
 - How to enforce the desired VLANs stitching state with a declarative approach 
-  - [enforce the desired state against the network (best approach to manage the network. Declarative approach)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#enforce-the-desired-state-against-the-network-best-approach-to-manage-the-network-declarative-approach) 
-  - [execute this playbook in dry-run mode to know what changes would happens on one specific device](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#execute-this-playbook-in-dry-run-mode-to-know-what-changes-would-happens-on-one-specific-device)
-  - [execute this playbook to enforce the desired state against the network](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#execute-this-playbook-to-enforce-the-desired-state-against-the-network) 
-  - [verify if the desired vlans are configured properly on devices](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#verify-if-the-desired-vlans-are-configured-properly-on-devices)
-  - [login on junos devices and run some show commands](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#login-on-junos-devices-and-run-some-show-commands) 
+  - [enforce the desired state against the network (best approach to manage the network. Declarative approach)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#enforce-the-desired-state-against-the-network-best-approach-to-manage-the-network-declarative-approach) 
+  - [execute this playbook in dry-run mode to know what changes would happens on one specific device](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#execute-this-playbook-in-dry-run-mode-to-know-what-changes-would-happens-on-one-specific-device)
+  - [execute this playbook to enforce the desired state against the network](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#execute-this-playbook-to-enforce-the-desired-state-against-the-network) 
+  - [verify if the desired vlans are configured properly on devices](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#verify-if-the-desired-vlans-are-configured-properly-on-devices)
+  - [login on junos devices and run some show commands](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#login-on-junos-devices-and-run-some-show-commands) 
 
-- [How to rollback the network to a previous state](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#rollback-the-setup-to-the-previous-state)
+- [How to rollback the network to a previous state](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#rollback-the-setup-to-the-previous-state)
 
-- [additional playbooks to manage VLANs stitching (not ideal as more imperative approach)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#additionnal-playbooks-not-ideal-as-more-imperative-approach)
-  - [how to execute this playbook if you want to remove vlans](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#execute-this-playbook-if-you-want-to-remove-vlans) 
-  - [how to execute this playbook if you want to add vlans](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-use-this-repository#execute-this-playbook-if-you-want-to-add-vlans)
+- [additional playbooks to manage VLANs stitching (not ideal as more imperative approach)](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#additionnal-playbooks-not-ideal-as-more-imperative-approach)
+  - [how to execute this playbook if you want to remove vlans](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#execute-this-playbook-if-you-want-to-remove-vlans) 
+  - [how to execute this playbook if you want to add vlans](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#execute-this-playbook-if-you-want-to-add-vlans)
 
 ### Get the devices inventory 
 ```
