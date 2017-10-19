@@ -3,7 +3,7 @@
 - [How to download the repository locally](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally)
 
 - How to audit the network  
-  - [Get the devices inventory](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#get-the-devices-inventory) 
+  - [Get the junos facts from the devices](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#get-the-devices-inventory) 
   - [verify bgp sessions state is Established](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#verify-bgp-sessions-state-is-established) 
 
 - [How to generate yaml variables for ansible from a csv file](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-run-the-VLANs-stitching-management-demo#generate-yaml-variables-for-ansible-from-a-csv-file)
