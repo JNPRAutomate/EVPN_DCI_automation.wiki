@@ -1,4 +1,4 @@
-It could happen if the device configuration was locked, or if for some reasons the device was not reachable.
+It could happen if the device configuration was locked, or if for some reasons the device was not reachable.  
 You can retry manually or you can have your playbooks to retry automatically.
 
 ### how to retry manually
