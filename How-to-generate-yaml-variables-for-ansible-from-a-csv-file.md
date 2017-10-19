@@ -1,5 +1,4 @@
-[Download the repository locally](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally)
-
+[Download the repository locally](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally), then:  
 
 #### Edit the [csv file](https://github.com/ksator/EVPN_DCI_automation/blob/master/test.csv)  
 ```
