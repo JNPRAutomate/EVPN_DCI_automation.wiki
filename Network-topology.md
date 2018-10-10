@@ -14,4 +14,4 @@ QFX21 and 22 use MC-LAG. QFX23 and 24 use MC-LAG.
 
 QFX6 uses a LAG. QFX11 uses a LAG. 
 
-![resources/topology.png](https://github.com/ksator/EVPN_DCI_automation/blob/master/resources/topology.png)
+![resources/topology.png](https://github.com/JNPRAutomate/EVPN_DCI_automation/blob/master/resources/topology.png)

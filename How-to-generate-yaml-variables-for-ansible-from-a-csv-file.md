@@ -1,6 +1,6 @@
-[Download the repository locally](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally), then:  
+[Download the repository locally](https://github.com/JNPRAutomate/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally), then:  
 
-#### Edit the [csv file](https://github.com/ksator/EVPN_DCI_automation/blob/master/vars.csv)  
+#### Edit the [csv file](https://github.com/JNPRAutomate/EVPN_DCI_automation/blob/master/vars.csv)  
 ```
 nano vars.csv 
 ```
@@ -19,11 +19,11 @@ Vlan-id,Subnet,virtual_mac,DC1,DC2
 207,10.207.0.0/16,00:25:07:00:00:01,True,False
 208,10.208.0.0/16,00:25:08:00:00:01,True,True
 ```
-#### Execute [this python script](https://github.com/ksator/EVPN_DCI_automation/blob/master/generate_yml_vars.py)
+#### Execute [this python script](https://github.com/JNPRAutomate/EVPN_DCI_automation/blob/master/generate_yml_vars.py)
 ```
 python ./generate_yml_vars.py
 ```
-#### check the new [variables](https://github.com/ksator/EVPN_DCI_automation/blob/master/README.md#variables)   
+#### check the new [variables](https://github.com/JNPRAutomate/EVPN_DCI_automation/blob/master/README.md#variables)   
 ```
 git diff group_vars/DC1/vlans.yml
 ```

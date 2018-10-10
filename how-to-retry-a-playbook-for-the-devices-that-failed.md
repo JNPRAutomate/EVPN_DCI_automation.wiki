@@ -1,5 +1,5 @@
 It could happen if the device configuration was locked, or if for some reasons the device was not reachable.  
-You can retry [manually](https://github.com/ksator/EVPN_DCI_automation/wiki/how-to-retry-a-playbook-for-the-devices-that-failed#how-to-retry-manually) or you can have your playbooks to retry [automatically](https://github.com/ksator/EVPN_DCI_automation/wiki/how-to-retry-a-playbook-for-the-devices-that-failed#how-to-retry-automatically).
+You can retry [manually](https://github.com/JNPRAutomate/EVPN_DCI_automation/wiki/how-to-retry-a-playbook-for-the-devices-that-failed#how-to-retry-manually) or you can have your playbooks to retry [automatically](https://github.com/JNPRAutomate/EVPN_DCI_automation/wiki/how-to-retry-a-playbook-for-the-devices-that-failed#how-to-retry-automatically).
 
 ### how to retry manually
 
@@ -67,7 +67,7 @@ ok: [QFX21] => {
 ok: [QFX24] => {
     "msg": "device QFX5100-48S3-24 runs version 14.1X53-D45.3"
 }
-	to retry, use: --limit @/home/ksator/EVPN_DCI_automation/pb.get.junos.facts.retry
+	to retry, use: --limit @/home/JNPRAutomate/EVPN_DCI_automation/pb.get.junos.facts.retry
 
 PLAY RECAP *********************************************************************
 Dori                       : ok=1    changed=0    unreachable=0    failed=1   
@@ -92,7 +92,7 @@ ok: [Dori]
 
 TASK [Retrieve information from devices running Junos] *************************
 fatal: [Dori]: FAILED! => {"changed": false, "failed": true, "msg": "unable to connect to 10.161.34.131: ConnectTimeoutError(10.161.34.131)"}
-	to retry, use: --limit @/home/ksator/EVPN_DCI_automation/pb.get.junos.facts.retry
+	to retry, use: --limit @/home/JNPRAutomate/EVPN_DCI_automation/pb.get.junos.facts.retry
 
 PLAY RECAP *********************************************************************
 Dori                       : ok=1    changed=0    unreachable=0    failed=1   
@@ -103,19 +103,19 @@ Dori
 ```
 ```
 # pwd
-/home/ksator/EVPN_DCI_automation
+/home/JNPRAutomate/EVPN_DCI_automation
 ```
 you can run any of these commands to retry the playbook for the devices that failed: 
 ```
-root@ksator-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @/home/ksator/EVPN_DCI_automation/pb.get.junos.facts.retry
+root@JNPRAutomate-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @/home/JNPRAutomate/EVPN_DCI_automation/pb.get.junos.facts.retry
 
-root@ksator-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @pb.get.junos.facts.retry
+root@JNPRAutomate-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @pb.get.junos.facts.retry
 
-root@ksator-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @./pb.get.junos.facts.retry
+root@JNPRAutomate-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @./pb.get.junos.facts.retry
 ```
 
 ```
-root@ksator-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @./pb.get.junos.facts.retry
+root@JNPRAutomate-virtual-machine:~/EVPN_DCI_automation# ansible-playbook pb.get.junos.facts.yml --limit @./pb.get.junos.facts.retry
 
 PLAY [Get Facts] ***************************************************************
 
@@ -124,7 +124,7 @@ ok: [Dori]
 
 TASK [Retrieve information from devices running Junos] *************************
 fatal: [Dori]: FAILED! => {"changed": false, "failed": true, "msg": "unable to connect to 10.161.34.131: ConnectTimeoutError(10.161.34.131)"}
-    to retry, use: --limit @/home/ksator/EVPN_DCI_automation/pb.get.junos.facts.retry
+    to retry, use: --limit @/home/JNPRAutomate/EVPN_DCI_automation/pb.get.junos.facts.retry
 
 PLAY RECAP *********************************************************************
 Dori                       : ok=1    changed=0    unreachable=0    failed=1   
@@ -242,7 +242,7 @@ TASK [Print some facts] ********************************************************
 ok: [Superfast] => {
     "msg": "device Superfast-QFX runs version 17.3R1.10"
 }
-fatal: [Dori]: FAILED! => {"failed": true, "msg": "The conditional check 'junos.facts.version != \"12.3R11.2\"' failed. The error was: error while evaluating conditional (junos.facts.version != \"12.3R11.2\"): 'dict object' has no attribute 'facts'\n\nThe error appears to have been in '/home/ksator/EVPN_DCI_automation/pb.get.junos.facts.yml': line 39, column 6, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n\n   - name: Print some facts\n     ^ here\n"}
+fatal: [Dori]: FAILED! => {"failed": true, "msg": "The conditional check 'junos.facts.version != \"12.3R11.2\"' failed. The error was: error while evaluating conditional (junos.facts.version != \"12.3R11.2\"): 'dict object' has no attribute 'facts'\n\nThe error appears to have been in '/home/JNPRAutomate/EVPN_DCI_automation/pb.get.junos.facts.yml': line 39, column 6, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n\n   - name: Print some facts\n     ^ here\n"}
 ok: [Nori] => {
     "msg": "device Nori-QFX runs version 17.3R1-S1.5"
 }
@@ -267,7 +267,7 @@ ok: [QFX23] => {
 ok: [QFX24] => {
     "msg": "device QFX5100-48S3-24 runs version 14.1X53-D45.3"
 }
-  to retry, use: --limit @/home/ksator/EVPN_DCI_automation/pb.get.junos.facts.retry
+  to retry, use: --limit @/home/JNPRAutomate/EVPN_DCI_automation/pb.get.junos.facts.retry
 
 PLAY RECAP *********************************************************************
 Dori                       : ok=2    changed=0    unreachable=0    failed=1   

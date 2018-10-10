@@ -1,4 +1,4 @@
-[Download the repository locally](https://github.com/ksator/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally) and then execute this python script:   
+[Download the repository locally](https://github.com/JNPRAutomate/EVPN_DCI_automation/wiki/How-to-get-the-remote-repo-content-locally) and then execute this python script:   
 
 
 ```
